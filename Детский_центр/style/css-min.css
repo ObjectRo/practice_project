@@ -1,0 +1,735 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+header{
+    border-bottom: 1px black solid;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-evenly;
+    position: sticky;
+}
+.header-main-button{
+    width: 300px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-variant: small-caps;
+    background: linear-gradient(
+    90deg,
+    #ff0000,
+    #ffa500,
+    #ffff00,
+    #008000,
+    #0000ff,
+    #4b0082,
+    #800080);
+    background-clip: text;
+    color: transparent;
+    text-decoration: none;
+}
+.header-buttons-block{
+    width: 1000px;
+    height: 80px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.header-buttons{
+    width: 200px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+}
+.main-cover{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 900px;
+    background-image: linear-gradient(rgba(18, 89, 75, 0.35)), url('https://avatars.mds.yandex.net/get-altay/4412404/2a000001779661f485b405e42d8662cf08c6/orig');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.main-cover-text-block{
+    width: 100%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.main-cover-text{
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+.main-we-1{
+    width: 100%;
+    height: 600px;
+    display: flex;
+}
+.main-we-1-part1{
+    margin: 0;
+    padding: 0;
+    width: 50%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 50px;
+}
+.main-we-1-part1-text{
+    margin: 0;
+    padding: 0;
+    padding-left: 100px;
+    text-align: left;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.main-we-1-part2{
+    margin: 0;
+    padding: 0;
+    width: 50%;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main-we-1-ellipse{
+    width: 700px;
+    height: 400px;
+    background-image: url("https://acadiakids.ru/wp-content/uploads/2024/03/240318-acadiakids-12.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    border-radius: 100%;
+}
+.main-we-2{
+    width: 100%;
+    height: 600px;
+    display: flex;
+}
+.main-we-2-part-1{
+    margin: 0;
+    padding: 0;
+    width: 50%;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main-we-2-rectangle{
+    margin: 0;
+    padding: 0;
+    width: 700px;
+    height: 400px;
+    background-image: url("https://static.tildacdn.com/tild6531-3264-4834-a663-616438663862/IMG_6346.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    border-top-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+.main-we-2-part-2{
+    margin: 0;
+    padding: 0;
+    width: 50%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 70px;
+}
+.main-we-2-part-2-text{
+    margin: 0;
+    padding: 0;
+    padding-right: 100px;
+    text-align: right;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.main-form{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 960px;
+    display: flex;
+    background-image: linear-gradient(rgba(18, 89, 75, 0.35)), url("https://static.vecteezy.com/system/resources/previews/024/606/628/non_2x/kids-playground-with-carousel-and-slide-free-vector.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.main-form-part1{
+    width: 50%;
+    height: 960px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.main-form-part1-headline{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+    font-variant: small-caps;
+    font-weight: bolder;
+}
+.main-form-part1-text{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+}
+.main-form-part2{
+    width: 50%;
+    height: 960px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form-for-main{
+    width: 300px;
+    height: 400px;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.main-form-headline{
+    margin-top: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    align-self: center;
+    text-align: center;
+}
+label{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+}
+input{
+    width: 200px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.main-form-button{
+    margin-top: 10px;
+    width: 200px;
+    height: 25px;
+    background-color: rgb(17, 74, 230);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+    border-radius: 5px;
+}
+.main-request{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 960px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(rgba(47, 56, 218, 0.35)), url("https://i.pinimg.com/originals/38/8e/5e/388e5eb926ee6b67855ab365ea0e33ca.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    gap: 30px;
+}
+.main-request-h2{
+    font-size: 40px;
+    font-variant: small-caps;
+    text-align: center;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.main-request-p{
+    font-size: 30px;
+    text-align: center;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.main-request-a{
+    width: 400px;
+    height: 120px;
+    border-radius: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #09C72B;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+    color: white;
+    text-decoration: none;
+}
+.footer1{
+    width: 100%;
+    height: 80px;
+    background-color: #E3E3E3;
+    display: flex;
+    justify-content: space-evenly;
+}
+.footer1-main-button{
+    width: 300px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-variant: small-caps;
+    background: linear-gradient(
+    90deg,
+    #ff0000,
+    #ffa500,
+    #ffff00,
+    #008000,
+    #0000ff,
+    #4b0082,
+    #800080);
+    background-clip: text;
+    color: transparent;
+    text-decoration: none;
+}
+.footer1-buttons-block{
+    width: 1000px;
+    height: 80px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.footer1-buttons{
+    width: 200px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+}
+.footer2{
+    width: 100%;
+    height: 80px;
+    background-color: #E3E3E3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(1, 1, 1, 0.5);
+}
+.contacts-block{
+    width: 100%;
+    height: 840px;
+    display: flex;
+}
+.contacts-block-part1{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+}
+.h2{
+    font-variant: small-caps;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    padding-left: 60px;
+}
+.cont-p1-p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    padding-left: 60px;
+}
+.contacts-block-part2{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.prices-block{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+table{
+    margin: 50px;
+    width: 1700px;
+}
+.prices-table, td{
+    border: 2px black solid;
+    align-self: center;
+    border-collapse: collapse;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    padding: 20px;
+
+}
+.prices-table-head{
+    text-align: center;
+    background-color: #4FC576;
+    text-align: center;
+}
+.pt-td23{
+    text-align: center;
+}
+.reviewes{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.reviewes-block{
+    width: 1600px;
+    height: 250px;
+    background-color: #F0CFCF;
+    align-self: center;
+    border-radius: 50px;
+    display: flex;
+    flex-direction: column;
+}
+.reviewes-send-head{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    text-align: center;
+}
+.reviewes-form{
+    width: 1400px;
+    height: auto;
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.reviewes-input{
+    width: 1400px;
+    padding: 10px;
+}
+.reviewes-textarea{
+    width: 1400px;
+    padding: 10px;
+    height: 150px;
+}
+.reviewes-text{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    padding-left: 60px;
+}
+.reviewes-checkbox-text{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+.reviewes-button{
+    width: 220px;
+    height: 60px;
+    background-color: #4655FB;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    border: 0;
+    margin-bottom: 40px;
+}
+.application-box{
+    width: 100%;
+    height: 730px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.application-h2{
+    font-variant: small-caps;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+.application-form{
+    width: 500px;
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+}
+.application-input{
+    width: 500px;
+    height: 50px;
+    background-color: #D9D9D9;
+    border-radius: 15px;
+    border: 1px solid black;
+    align-self: center;
+}
+.application-button{
+    width: 500px;
+    height: 50px;
+    background-color: #096BFF;
+    border: 0;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    align-self: center;
+}
+.h2-red{
+    font-variant: small-caps;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: red;
+}
+.login-block{
+    width: 100%;
+    height: 730px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.login-form{
+    width: 500px;
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+}
+.login-input{
+    width: 500px;
+    height: 50px;
+    background-color: #D9D9D9;
+    border-radius: 15px;
+    border: 1px solid black;
+    align-self: center;
+}
+.login-button{
+    width: 500px;
+    height: 50px;
+    background-color: #096BFF;
+    border: 0;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    align-self: center;
+    text-decoration: none;
+}
+.login-h2{
+    font-variant: small-caps;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+.account-block{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+.account-data{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.account-image{
+    height: 30%;
+}
+.account-profile-name-data{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+.account-profile-data{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    margin: 5px;
+}
+.account-regist{
+    width: 50%;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.account-regist-h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+}
+.account-regist-active-green{
+    width: 90%;
+    height: 200px;
+    border-radius: 20px;
+    background-color: #56E280;
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+}
+.account-regist-active-yellow{
+    width: 90%;
+    height: 200px;
+    border-radius: 20px;
+    background-color: #CDE256;
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+}
+.account-regist-active-red{
+    width: 90%;
+    height: 200px;
+    border-radius: 20px;
+    background-color: #E27256;
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+}
+.account-regist-active-cyan{
+    width: 90%;
+    height: 170px;
+    border-radius: 20px;
+    background-color: #89E5E5;
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+.account-regist-p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+.account-regist2{
+    width: 50%;
+    height: 2200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.account-regist-form{
+    width: 95%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+.account-regist-form-emptyblock{
+    width: 100px;
+}
+.account-regist-form-p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #006207;
+    font-weight: 600;
+}
+.one{
+    margin: 0;
+    padding: 0;
+    width: 250px;
+}
+.manager-block{
+    width: 100%;
+    height: 1700px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.manager-registblock-account{
+    margin-bottom: 30px;
+    width: 90%;
+    height: 250px;
+    background-color: #C7C7C7;
+    border-radius: 25px;
+    display: flex;
+}
+.manag-reg-acc-p1{
+    padding-left: 30px;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.manag-reg-acc-p2{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.manag-reg-accept{
+    width: 230px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    background-color: #23D419;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    border-radius: 25px;
+    border: 0;
+    font-weight: 600;
+}
+.manag-reg-reject{
+    width: 230px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    background-color: #D41919;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    border-radius: 25px;
+    border: 0;
+    font-weight: 600;
+}
+.manager-registblock-lessons{
+    margin-bottom: 30px;
+    width: 90%;
+    height: 300px;
+    background-color: #78DCE3;
+    border-radius: 25px;
+    display: flex;
+}
